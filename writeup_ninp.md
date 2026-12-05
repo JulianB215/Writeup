@@ -6,7 +6,7 @@ Pour une couverture d'agent, il faut fabriquer un NINP crédible. On dispose de 
 
 - `ninp.txt` : 43 876 NINP authentiques ayant fuité, au 1er janvier 2026 ;  
 - `un_seul_ninp_valide.txt` : 1 000 NINP, dont un seul est valide ;  
-- `Le_Paradisland_en_quelques_mots.pdf` : informations en source ouverte. Ce fichier n'a pas été utilisé, il était absent lors de l'analyse.
+- `Le_Paradisland_en_quelques_mots.pdf` : informations en source ouverte. 
 
 Tout le format a été retrouvé par analyse statistique de l'échantillon.
 
