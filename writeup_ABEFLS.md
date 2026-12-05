@@ -171,25 +171,6 @@ Le mot attendu est donc **introuvable**, celui que l'on « fait mentir ».
 
 ---
 
-## Dernière couche (méthode seulement)
-
-Après la transposition, on obtient environ 515 000 paires, avec 35 symboles distincts. C'est
-une **substitution simple de 36 symboles**, qu'on casse par analyse de fréquences et par la
-structure du texte :
-
-- le symbole le plus fréquent est l'espace ;
-- un symbole revient devant presque chaque lettre du titre : c'est un marqueur de majuscule ;
-- le titre se lit « Livre premier », puis « Fable I : La Cigale et la Fourmi ». Le texte est
-  un recueil de fables de La Fontaine, ce qui donne très vite les autres correspondances ;
-- les accents sont codés par un symbole placé après la lettre ;
-- la ponctuation est codée par un symbole d'échappement suivi d'une lettre.
-
-Le texte déchiffré contient un passage adressé aux IA (« Fable XXVIII »), qui signale que
-l'épreuve est réservée aux humains. Les deux dernières questions sont donc laissées au
-lecteur.
-
----
-
 ## Outils et scripts
 
 | Fichier | Rôle |
